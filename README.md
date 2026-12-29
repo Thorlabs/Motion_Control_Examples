@@ -54,7 +54,7 @@ TPA101, TQD001
 
 **Elliptecs**
 
-ELL6, ELL9, ELL12, ELL14, ELL17, ELL18, ELL20
+ELL6, ELL14, ELL17, ELL18, ELL20
 
 ## How to Find an Example for Your Device in Your Chosen Language
 
@@ -62,8 +62,8 @@ Examples for individual devices or device groups can be found in their own indiv
 
 ## Requirements
 
-Most examples, including those for Benchtop Controllers, Integrated Stages, Modular Rack, K-Cubes, and T-Cubes, use the libraries provided with Thorlabs' Kinesis or the newer XA software. Both software packages can be found [here](https://www.thorlabs.com/software_pages/ViewSoftwarePage.cfm?Code=Motion_Control&viewtab=0). 
-Examples for Elliptec Series devices use the libraries included with the Elliptec software, which is available [here](https://www.thorlabs.com/software-pages/ell?tabName=Application).
+Most examples, including those for Benchtop Controllers, Integrated Stages, Modular Rack, K-Cubes, and T-Cubes, use the libraries provided with Thorlabs' Kinesis or the newer XA software. Both software packages can be found [here](https://www.thorlabs.com/software_pages/ViewSoftwarePage.cfm?Code=Motion_Control&viewtab=0). Examples for Elliptec Series devices use the libraries included with the Elliptec software, which is available [here](https://www.thorlabs.com/software-pages/ell?tabName=Application).  
+
 DLLs are not provided by this repository in order to save space and ensure that the latest or most appropriate versions of the DLLs are used with your application.
 
 Additionally, Thorlabs currently only provides DLLs for Windows.  For Linux operating systems, it is currently necessary to communicate with devices using serial commands via the FTDI chip present in all MotionControl devices. The FTDI drivers can be found [here](https://ftdichip.com/drivers/d2xx-drivers/). XA can be provided for Linux upon request.
